@@ -46,7 +46,7 @@ rand.workspace = true
 serde_yaml = "0.9"
 
 # HTTP client (transcription + HTTP providers)
-reqwest = { version = "0.12", features = ["multipart", "json", "gzip", "brotli", "deflate"] }
+reqwest = { workspace = true, features = ["multipart", "gzip", "brotli", "deflate"] }
 
 # Config parsing (multi-format)
 config.workspace = true
